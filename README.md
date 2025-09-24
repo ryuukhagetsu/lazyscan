@@ -1,9 +1,9 @@
 # 🎯 LazyScan - Automated Recon & Vulnerability Scanner
 
 ```
-╦  ┌─┐┌─┐┬ ┬╔═╗┌─┐┌─┐┌┐┌
-║  ├─┤┌─┘└┬┘╚═╗│  ├─┤│││
-╩═╝┴ ┴└─┘ ┴ ╚═╝└─┘┴ ┴┘└┘
+█░░░█ ░█▀▀█ ░█▄─░█ ░█──░█ ░█▀▀▀█ ░█▀▀█ ░█▄─░█
+░█▄█░ ░█─── ░█░█░█ ░█░█░█ ░█──░█ ░█▄▄█ ░█░█░█
+░█░█░ ░█▄▄█ ░█──▀█ ─░█░█─ ░█▄▄▄█ ░█─── ░█──▀█
 ```
 
 **LazyScan** adalah automated reconnaissance & vulnerability scanner yang menggabungkan berbagai tools untuk melakukan scanning lengkap dengan notifikasi Telegram real-time.
@@ -195,6 +195,63 @@ Tool ini dibuat untuk **authorized security testing only**. Pastikan Anda memili
 
 - 📧 **Issues:** [GitHub Issues](https://github.com/ryuukhagetsu/lazyscan/issues)
 - 💬 **Questions:** Create an issue dengan label "question"
+
+---
+
+## 📋 To-Do List
+
+### 🔧 Tool Integrations
+- [ ] **Amass Integration** - Advanced subdomain enumeration
+- [ ] **Gau Integration** - Additional URL discovery from AlienVault's OTX
+- [ ] **Assetfinder Integration** - Alternative subdomain finder
+- [ ] **Ffuf Integration** - Directory and parameter fuzzing
+- [ ] **Paramspider Integration** - Enhanced parameter discovery
+- [ ] **Dalfox Integration** - Advanced XSS vulnerability scanner
+- [ ] **SQLMap Integration** - Automated SQL injection testing
+- [ ] **Naabu Integration** - Port scanning capabilities
+- [ ] **Hakrawler Integration** - Web application discovery
+- [ ] **Gospider Integration** - Fast web spider
+- [ ] **Arjun Integration** - HTTP parameter discovery
+
+### ⚡ Performance Upgrades
+- [ ] **Multi-threading Support** - Parallel processing untuk speed up
+- [ ] **Async HTTP Requests** - Non-blocking network operations
+- [ ] **Memory Optimization** - Efficient handling untuk large datasets
+- [ ] **Progress Bars** - Real-time progress indication
+- [ ] **Resume Functionality** - Continue interrupted scans
+- [ ] **Smart Caching** - Cache results to avoid repeated work
+- [ ] **Rate Limiting Controls** - Configurable request rates
+- [ ] **Batch Processing** - Process multiple targets efficiently
+- [ ] **Resource Monitoring** - CPU/Memory usage tracking
+- [ ] **Parallel Nuclei Scanning** - Run multiple Nuclei instances
+
+### 🎯 Additional Features
+- [ ] **Custom Wordlists** - Support untuk custom wordlist files
+- [ ] **JSON Output Format** - Machine-readable output
+- [ ] **HTML Report Generation** - Pretty web-based reports
+- [ ] **Database Integration** - Store results in database
+- [ ] **API Endpoint** - REST API untuk automation
+- [ ] **Docker Support** - Containerized deployment
+- [ ] **CI/CD Integration** - GitHub Actions templates
+- [ ] **Web Dashboard** - Web interface untuk monitoring
+- [ ] **Screenshot Integration** - Automated screenshot capture
+- [ ] **Custom Nuclei Templates** - Support untuk custom templates
+
+### 📱 Telegram Enhancements
+- [ ] **Multiple Telegram Channels** - Send to different channels
+- [ ] **Telegram Bot Commands** - Interactive bot controls
+- [ ] **Custom Notification Filters** - Filter by severity/type
+- [ ] **Telegram File Uploads** - Send scan results as files
+- [ ] **Real-time Progress Updates** - Live progress in Telegram
+- [ ] **Telegram Webhooks** - Webhook-based notifications
+
+### 🔐 Security & Reliability
+- [ ] **Input Validation** - Robust input sanitization
+- [ ] **Error Recovery** - Better error handling & recovery
+- [ ] **Logging System** - Comprehensive logging mechanism
+- [ ] **Configuration Validation** - Validate configs before running
+- [ ] **Backup & Restore** - Backup scan results automatically
+- [ ] **SSL/TLS Verification** - Proper certificate validation
 
 ---
 
